@@ -1,3 +1,35 @@
+=×= 17/12/2026 =×=
+
+   * sync
+Sync Latest RisingOS Source
+
+   * kernel
+upstream: Upstream Kernel Version
+net: tcp: backport BBRv3 to android15-6.6 with Android KABI compliance
+net: ipv4: Bring back ip_local_unbindable_ports for VoWIFI
+kernfs: Avoid dynamic memory allocation for small write_iter() buffers
+input: misc: qcom-hv-haptics: Fall back to the default F0 on a bad calibration
+thermal: mi_thermal_interface: Notify sysfs on thermal mode writes
+drivers: scsi: ufs-qcom: set auto hibern8 back to 1ms
+
+   * vendor
+garnet: Added Qcom PerfD + BoostFramework
+garnet: Fix the camera SNPE crash on the parrot 6.6 FastRPC
+garnet: Import QCOM audio effects from OnePlus 9R
+
+   * dolby
+app: Updated to new Dolby App
+app: Add MiSound Options
+app: Added ViperFX Features
+
+   * device
+garnet: Switch to Qcom PerfD
+bluetooth: Add Fixes in Sound when recive notifications or alarms
+garnet: Use Qcom Audio Effects Implementation
+garnet: Improve Mi Turbo Charging
+garnet: Improve Idle
+garnet: Add LazyRCU
+
 =×= 20/11/2026 =×=
 
    * kernel
